@@ -1,0 +1,7 @@
+Arduino Uno                     IR Sensor / Single LED
+-----------                     ----------------------------------------
+5V  ------------------------->  IR sensor VCC
+GND ------------------------->  IR sensor GND
+D2  ------------------------->  IR sensor OUT
+D8  ------------------------->  220 ohm resistor -> LED anode (+)
+GND ------------------------->  LED cathode (-)

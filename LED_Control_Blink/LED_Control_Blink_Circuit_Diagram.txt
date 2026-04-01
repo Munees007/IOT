@@ -1,0 +1,5 @@
+NodeMCU ESP8266                LED
+--------------                 -------------------------------
+D1  ------------------------->  220 ohm resistor -> LED anode (+)
+GND ------------------------->  LED cathode (-)
+USB / Wi-Fi ----------------->  Power board and connect to Blynk

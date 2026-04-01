@@ -1,0 +1,10 @@
+Arduino Uno                     HC-SR04 / Three LEDs
+-----------                     ----------------------------------------
+5V  ------------------------->  HC-SR04 VCC
+GND ------------------------->  HC-SR04 GND
+D9  ------------------------->  HC-SR04 TRIG
+D10 ------------------------->  HC-SR04 ECHO
+D2  ------------------------->  220 ohm resistor -> Red LED anode (+)
+D3  ------------------------->  220 ohm resistor -> Yellow LED anode (+)
+D4  ------------------------->  220 ohm resistor -> Green LED anode (+)
+GND ------------------------->  All LED cathodes (-)

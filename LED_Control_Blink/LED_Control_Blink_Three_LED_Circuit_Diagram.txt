@@ -1,0 +1,8 @@
+Arduino Uno                     Three LEDs / Push Button
+-----------                     ----------------------------------------
+D8  ------------------------->  220 ohm resistor -> LED 1 anode (+)
+D9  ------------------------->  220 ohm resistor -> LED 2 anode (+)
+D10 ------------------------->  220 ohm resistor -> LED 3 anode (+)
+GND ------------------------->  All LED cathodes (-)
+D2  ------------------------->  Push button one side
+GND ------------------------->  Push button other side

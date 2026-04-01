@@ -1,0 +1,8 @@
+Arduino Uno                     Moisture Sensor / Servo
+-----------                     --------------------------------
+5V  ------------------------->  Moisture sensor VCC
+GND ------------------------->  Moisture sensor GND
+A0  ------------------------->  Moisture sensor AO
+5V  ------------------------->  Servo red wire
+GND ------------------------->  Servo brown/black wire
+D9  ------------------------->  Servo signal wire

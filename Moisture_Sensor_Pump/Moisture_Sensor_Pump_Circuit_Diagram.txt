@@ -1,0 +1,11 @@
+Arduino Uno                     Moisture Sensor / Relay / Pump
+-----------                     -----------------------------------------------
+5V  ------------------------->  Moisture sensor VCC
+GND ------------------------->  Moisture sensor GND
+A0  ------------------------->  Moisture sensor AO
+D7  ------------------------->  Relay IN
+5V  ------------------------->  Relay VCC
+GND ------------------------->  Relay GND
+External + supply ----------->  Relay COM
+Relay NO -------------------->  Pump positive
+Pump negative --------------->  External - supply

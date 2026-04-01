@@ -1,0 +1,9 @@
+Arduino Uno                     IR Sensor / Three LEDs
+-----------                     ----------------------------------------
+5V  ------------------------->  IR sensor VCC
+GND ------------------------->  IR sensor GND
+D2  ------------------------->  IR sensor OUT
+D8  ------------------------->  220 ohm resistor -> LED 1 anode (+)
+D9  ------------------------->  220 ohm resistor -> LED 2 anode (+)
+D10 ------------------------->  220 ohm resistor -> LED 3 anode (+)
+GND ------------------------->  All LED cathodes (-)

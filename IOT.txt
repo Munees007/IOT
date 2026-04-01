@@ -1,0 +1,10 @@
+		IOT
+Blinking LED
+Ultrasonic sensor with THREE LED
+IR Sensor
+Moisture Sensor with pump
+Moisture sensor with servo motor
+Led control with blink
+
+
+these are the excerises bro i need coding and steps to connect like circuit diagram

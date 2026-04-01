@@ -1,0 +1,6 @@
+Arduino Uno                     Single LED / Push Button
+-----------                     ----------------------------------------
+D8  ------------------------->  220 ohm resistor -> LED anode (+)
+GND ------------------------->  LED cathode (-)
+D2  ------------------------->  Push button one side
+GND ------------------------->  Push button other side
